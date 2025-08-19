@@ -7,6 +7,7 @@ Note: The wiki is in development process.
 ## Configuring GAALOP
 - [Algebras](wiki/Defining-Algebras)
 - [Visualizer](wiki/Visualizer)
+- [Maximama}(wiki/Maxima)
 
 ## Using GAALOP
 - Start the UI by "Run" in the conext menu of the "Gaalop GUI" subproject
