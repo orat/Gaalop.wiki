@@ -16,11 +16,13 @@ Line 2,3,5 can be empty, if no basis transformation exits.
 
 The following shows an example for the conformal geometric algebra (5d):
 
-```1,e1,e2,e3,einf,e0
+```
+1,e1,e2,e3,einf,e0
 ep=0.5*einf-e0,em=0.5*einf+e0
 1,e1,e2,e3,ep,em
 e1=1,e2=1,e3=1,ep=1,em=-1
-2e0=0.5*em-0.5*ep,einf=em+ep```
+2e0=0.5*em-0.5*ep,einf=em+ep
+```
 
 Insert into the "macros.clu" file all the macros of your geometric algebra, at least it must contain following macros:
 - "createPoint" with the arguments x,y,z when using visualizer. It returns the point representation of a point given
