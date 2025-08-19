@@ -1,6 +1,8 @@
 Starting Gaalop for the first time, the conformal geometric algebra (5d) is used by default. However, Gaalop is able to
 handle arbitrary algebras. It is able to read in built-in and external algebra definition files. 
 
+## Defining your own algeba
+
 If you want to integrate an additional algebra, create a directory with the algebra name. Create in this directory 2 files:
 - definition.csv
 - macros.clu
@@ -37,3 +39,6 @@ the Gaalop window.
 
 The userMacroFilePath property can be used for automatically integrating a user-specific macro file. These macros are
 inserted at the beginning of each compiling CLUScript. If this property is empty, no user-specific macro file is used.
+
+## Limitations
+- The order of the basis bladed in a blade is automatically generated. At the moment there is no possibility to change it. Therefore algebras defined e.g. like Eric Lengyel can not be declared in Gaalop. An extention of gaalop is planed.
