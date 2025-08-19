@@ -1,9 +1,11 @@
 ## Configure
 
-The main configuration property isshown in the "Visualizer" tab. You have to configure where native libraries from lwjgl are searched. Choose an appropriate  directory. 
+### lwjgl based
 
-If this is done, the Ganja.js can be used by choosing "Ganja Visual Code inserter" in the Combobox to configure the "VisualCodeInserter" (right side of the main window). 
+There is a buildin Visualizer based on lwjgl which shows points clouds in an external window.
 
-The other both possibilities "Visual Code Inserter" and "Visual Code Inserter 2d" are in general not useful.
+The main configuration property to use it is shown in the "Visualizer" tab. You have to configure where native libraries from lwjgl are searched. Choose the appropriate directory depending on the used operating system (libraries for linux, windows and apple os are shiped with gaalop).
 
-An additional property can be set in the "Ganja" tab: The default value of "outputMode" is "standalone_page"
+If this is done, choose "Visual Code inserter" in the Combobox to configure the "VisualCodeInserter" (right side of the main window). 
+
+### ganja.js based
