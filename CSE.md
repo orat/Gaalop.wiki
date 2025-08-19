@@ -7,3 +7,7 @@ The common subexpression elimination is disabled by default. It can be enabled i
 - in the GUI on the configuration tab by the option "optGCSE"
 - By using the command line option "--opt-gcse"
 - Via CMake option "optGCSE" when using the GAALOP Precompiler
+
+## Implementation
+
+Implementation is done by plain Java but optionally the algebra system Maxima can be used to find more common subexpressions.
