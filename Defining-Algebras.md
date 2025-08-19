@@ -1,0 +1,37 @@
+Starting Gaalop for the first time, the conformal geometric algebra (5d) is used by default. However, Gaalop is able to
+handle arbitrary algebras. It is able to read in built-in and external algebra definition files. 
+
+If you want to integrate an additional algebra, create a directory with the algebra name. Create in this directory 2 files:
+- definition.csv
+- macros.clu
+
+Insert into the "definition.csv" file the following contents:
+- set of all base vectors, starting with the base vector 1 and separated commas. This is baseVectorSet1.
+- the basis transformation from baseVectorSet1 to baseVectorSet2 for each element of baseVectorSet2.
+- set of all base vectors, starting with the base vector 1 and separated commas. This is baseVectorSet2.
+- signature of the algebra in baseVectorSet1
+- the basis transformation from baseVectorSet2 to baseVectorSet1 for each element of baseVectorSet1.
+
+Line 2,3,5 can be empty, if no basis transformation exits.
+
+The following shows an example for the conformal geometric algebra (5d):
+
+1,e1,e2,e3,einf,e0
+ep=0.5*einf-e0,em=0.5*einf+e0
+1,e1,e2,e3,ep,em
+e1=1,e2=1,e3=1,ep=1,em=-1
+2e0=0.5*em-0.5*ep,einf=em+ep
+
+Insert into the "macros.clu" file all the macros of your geometric algebra, at least it must contain following macros:
+- "createPoint" with the arguments x,y,z when using visualizer. It returns the point representation of a point given
+by the three coordinates x,y,z.
+- "Dual" with the arguments m. This macro dualizes multivector m.
+
+To integrate your geometric algebra in Gaalop, select in the Configuration Panel of Gaalop the tab "Algebra" and type in
+the directory path of the now created directory.
+
+After a restart of Gaalop, you should be able to select your algebra in the combobox "Algebra to use" at the right side of
+the Gaalop window.
+
+The userMacroFilePath property can be used for automatically integrating a user-specific macro file. These macros are
+inserted at the beginning of each compiling CLUScript. If this property is empty, no user-specific macro file is used.
