@@ -6,6 +6,7 @@ Note: The wiki is in development process.
 
 ## Configuring GAALOP
 - [Algebras](wiki/Defining-Algebras)
+- [Visualizer](wiki/Visualizer)
 
 ## Using GAALOP
 - [Buitin Functions](wiki/Builtin-Functions)
