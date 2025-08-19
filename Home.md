@@ -4,6 +4,9 @@ Note: The wiki is in development process.
 - [Compiling GAALOP](wiki/Compiling-GAALOP)
 - [Compiling GAALOP Precompiler](wiki/Compiling-GAALOP-Precompiler)
 
+## Configuring GAALOP
+- [Defining Algebras](wiki/Defining-Algebras)
+
 ## Using GAALOP
 - [Buitin Functions](wiki/Builtin-Functions)
 - [Pragmas](wiki/Pragmas)
