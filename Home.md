@@ -9,6 +9,7 @@ Note: The wiki is in development process.
 - [Visualizer](wiki/Visualizer)
 
 ## Using GAALOP
+- Start the UI by "Run" in the conext menu of the "Gaalop GUI" subproject
 - [Buitin Functions](wiki/Builtin-Functions)
 - [Pragmas](wiki/Pragmas)
 - [CSE](wiki/CSE)
