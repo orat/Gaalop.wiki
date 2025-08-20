@@ -10,7 +10,7 @@ Note: The wiki is in development process.
 - [Maximama](wiki/Maxima)
 
 ## Using GAALOP
-- Start the UI by "Run" in the conext menu of the "Gaalop GUI" subproject
+- Start the UI in the Netbeans-IDE by "Run" in the conext menu of the "Gaalop GUI" subproject node in the "Projects" tab
 - [Buitin Functions](wiki/Builtin-Functions)
 - [Pragmas](wiki/Pragmas)
 - [CSE](wiki/CSE)
