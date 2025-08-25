@@ -1,6 +1,6 @@
 ## Configure
 
-### lwjgl based
+### lwjgl V2 based
 
 There is a builtin Visualizer available based on lwjgl (opengl based gaming engine) which shows point clouds in an external window.
 
@@ -8,6 +8,8 @@ The main configuration property to use it is shown in the "Visualizer" tab. You 
 
 If this is done, choose "Visual Code inserter" in the Combobox to configure the "VisualCodeInserter" (right side of the main window). 
 
+#### Limitations
+- fix window size 800x600 points
 
 ### Java native based 2d
 
