@@ -8,6 +8,9 @@ The main configuration property to use it is shown in the "Visualizer" tab. You 
 
 If this is done, choose "Visual Code inserter" in the Combobox to configure the "VisualCodeInserter" (right side of the main window). 
 
+#### Features
+- Recording into animated gif-files
+
 #### Limitations
 - fix window size 800x600 points
 - geometric objects are shown as point clouds only (no surface rendering)
