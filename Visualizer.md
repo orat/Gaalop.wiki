@@ -10,6 +10,7 @@ If this is done, choose "Visual Code inserter" in the Combobox to configure the 
 
 #### Limitations
 - fix window size 800x600 points
+- geometric objects are shown as point clouds only (no surface rendering)
 
 ### Java native based 2d
 
