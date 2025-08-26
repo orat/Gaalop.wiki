@@ -27,9 +27,9 @@ e1=1,e2=1,e3=1,ep=1,em=-1
 ```
 
 Insert into the "macros.clu" file all the macros of your geometric algebra, at least it must contain following macros:
-- "createPoint" with the arguments x,y,z when using visualizer. It returns the point representation of a point given
+- "createPoint" with the arguments x,y,z when using visualizer. It has to return the point representation of a point given
 by the three coordinates x,y,z.
-- "Dual" with the arguments m. This macro dualizes multivector m.
+- "Dual" with the argument m. This macro has to return the dual of a multivector m. The macros is used from the dual operator too.
 
 To integrate your geometric algebra in Gaalop, select in the Configuration Panel of Gaalop the tab "Algebra" and type in
 the directory path of the now created directory.
