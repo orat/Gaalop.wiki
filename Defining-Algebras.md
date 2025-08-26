@@ -33,6 +33,18 @@ The macro-file has the name "macros.clu" and has to include all the macros of yo
 by the three coordinates x,y,z.
 - "Dual" with the argument m. This macro has to return the dual of a multivector m. The macros is used from the dual operator too.
 
+The following shows an example for the conformal geometric algebra (5d):
+
+```
+//Creates a point in N3 of three coordinates x,y,z
+//args:
+//x
+//y
+//z
+createPoint = {
+    _P(1)*e1+_P(2)*e2+_P(3)*e3+0.5*(_P(1)*_P(1)+_P(2)*_P(2)+_P(3)*_P(3))*einf+e0
+}
+```
 ### Usage
 To integrate your geometric algebra in Gaalop, select in the Configuration Panel of Gaalop the tab "Algebra" and type in
 the directory path of the now created directory.
