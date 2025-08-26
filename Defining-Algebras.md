@@ -7,7 +7,8 @@ If you want to integrate an additional algebra, create a directory with the alge
 - definition.csv
 - macros.clu
 
-Insert into the "definition.csv" file the following contents:
+### Algebra definition file
+The name of the file is "definition.csv" and it has the following content:
 - set of all base vectors, starting with the base vector 1 and separated commas. This is baseVectorSet1.
 - the basis transformation from baseVectorSet1 to baseVectorSet2 for each element of baseVectorSet2.
 - set of all base vectors, starting with the base vector 1 and separated commas. This is baseVectorSet2.
@@ -26,11 +27,13 @@ e1=1,e2=1,e3=1,ep=1,em=-1
 2e0=0.5*em-0.5*ep,einf=em+ep
 ```
 
-Insert into the "macros.clu" file all the macros of your geometric algebra, at least it must contain following macros:
-- "createPoint" with the arguments x,y,z when using visualizer. It has to return the point representation of a point given
+### Marcos
+The macro-file has the name "macros.clu" and has to include all the macros of your geometric algebra, at least it must contain following macros:
+- "createPoint" with the arguments x,y,z when using visualizer. It has to return the point representation of a point in your algebra, given
 by the three coordinates x,y,z.
 - "Dual" with the argument m. This macro has to return the dual of a multivector m. The macros is used from the dual operator too.
 
+### Usage
 To integrate your geometric algebra in Gaalop, select in the Configuration Panel of Gaalop the tab "Algebra" and type in
 the directory path of the now created directory.
 
