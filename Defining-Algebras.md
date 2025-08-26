@@ -56,4 +56,4 @@ The userMacroFilePath property can be used for automatically integrating a user-
 inserted at the beginning of each compiling CLUScript. If this property is empty, no user-specific macro file is used.
 
 ## Limitations
-- The order of the basis bladed in a blade is automatically generated. At the moment there is no possibility to change it. Therefore algebras defined e.g. like Eric Lengyel can not be declared in Gaalop. An extention of gaalop is planed.
+- The order of the basis blades in a blade is automatically generated. At the moment there is no possibility to change it. Therefore algebras defined e.g. like Eric Lengyel can not be declared in Gaalop. An extention of gaalop is planed.
