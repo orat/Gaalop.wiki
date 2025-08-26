@@ -18,6 +18,8 @@ If this is done, choose "Visual Code inserter" in the Combobox to configure the 
 - fix window size 800x600 points
 - geometric objects are shown as point clouds only (no surface rendering)
 
+### lwjgl V3 based 
+
 ### Java native based 2d
 
 There is a 2d visualizer implemented based on plain java which can be used to work with the compass ruler algebra (2dcga).
@@ -28,3 +30,24 @@ You have to choose "Visual Code inserter" in the Combobox to configure the "Visu
 ### ganja.js based
 
 It is possible to generate code for ganja.js
+
+### external javascript based impl
+
+Experimentally, in development is a java script based visualization, server based and running in a browser window. It visualizes data which is written into a json file.
+
+#### Gaalop Settings
+- VisualCodelnserter:Visual Code Inserter
+- Optimization:Table-Based Approach 
+- CodeGenerator:json export 
+
+#### Export and Usage
+- Copy the generated JSON export into the assets folder of the visualizer.
+- Rename the file to jsonexport.json (replace the existing file).
+
+#### Starting the Visualizer
+- A local server is required to run the visualizer.
+- If Python is installed, you can start the server by running server.bat.
+- The visualizer will then be available in your browser at http://localhost:80.
+
+#### Notes
+- The visualizer has mainly been tested with Firefox.
