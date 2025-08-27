@@ -26,7 +26,7 @@ There is a 2d-visualizer implemented based on plain java which can be used to wo
 
 You have to choose "Visual Code inserter 2d" in the Combobox to configure the "VisualCodeInserter" (right side of the main window). 
 
-This visualizer is used in the book from Dietmar Hildenbrand.
+This visualizer is used in the book “Introduction to Geometric Algebra Computing”, CRC Press, Taylor & Francis Group 2019,[GeometricAlgebraComputingBook](https://www.amazon.com/Introduction-Geometric-Algebra-Computing-Computer/dp/1498748384) from Dietmar Hildenbrand.
 
 ### ganja.js based
 
