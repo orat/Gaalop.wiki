@@ -22,10 +22,11 @@ If this is done, choose "Visual Code inserter" in the Combobox to configure the 
 
 ### Java native based 2d
 
-There is a 2d visualizer implemented based on plain java which can be used to work with the compass ruler algebra (2dcga).
+There is a 2d-visualizer implemented based on plain java which can be used to work with the compass ruler algebra (2dcga).
 
-You have to choose "Visual Code inserter" in the Combobox to configure the "VisualCodeInserter" (right side of the main window). 
+You have to choose "Visual Code inserter 2d" in the Combobox to configure the "VisualCodeInserter" (right side of the main window). 
 
+This visualizer is used in the book from Dietmar Hildenbrand.
 
 ### ganja.js based
 
