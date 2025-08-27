@@ -32,6 +32,10 @@ This visualizer is used in the book “Introduction to Geometric Algebra Computi
 
 It is possible to generate code for ganja.js
 
+#### Limitations
+- Line strength for conics must be set by hand (scaling of the objects) 
+- max. dimension is 8
+
 ### external javascript based impl
 
 Experimentally, in development is a java script based visualization, server based and running in a browser window. It visualizes data which is written into a json file.
