@@ -27,6 +27,9 @@ e1=1,e2=1,e3=1,ep=1,em=-1
 2e0=0.5*em-0.5*ep,einf=em+ep
 ```
 
+#### Limitations
+- The names of the basis vectors have to start with the prefix "e" (only "1" is allowed as the first element in the line corresponding to the scalar)
+
 ### Macros
 The macro-file has the name "macros.clu" and has to include all the macros of your geometric algebra, at least it must contain following macros:
 - "createPoint" with the arguments x,y,z when using visualizer. It has to return the point representation of a point in your algebra, given
