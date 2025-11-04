@@ -28,7 +28,7 @@ e0=0.5*em-0.5*ep,einf=em+ep
 ```
 
 #### Limitations
-- The names of the basis vectors have to start with the prefix "e" (only "1" is allowed as the first element in the line corresponding to the scalar)
+- The names of the basis vectors must include an "e" (only "1" is allowed as the first element in the line corresponding to the scalar)
 
 ### Macros
 The macro-file has the name "macros.clu" and has to include all the macros of your geometric algebra, at least it must contain following macros:
