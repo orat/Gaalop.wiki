@@ -11,6 +11,15 @@ If this is done, choose "Visual Code inserter" in the Combobox to configure the 
 #### Features
 - Recording into animated gif-files
 
+#### How to use it
+
+To visualize multivectors (MVs) you have declare in the DSL which MV should be visualized. To do this use the prefix ":". Additional Colors can be specified:
+
+```
+:Green;
+:A = x1-0.5*(d14*d14)*einf;
+```
+
 #### Implementation details
 - Native libs for osx, linux and windows are bundled and during runtime automatically copied into a temp-folder. A configuration of a folder with native libs is not needed.
 - With newer JDK versions the visualization does not work any more, because of incompatibilites of the libraries. This is an open issue.
