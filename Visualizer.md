@@ -13,6 +13,7 @@ If this is done, choose "Visual Code inserter" in the Combobox to configure the 
 
 #### Implementation details
 - Native libs for osx, linux and windows are bundled and during runtime automatically copied into a temp-folder. A configuration of a folder with native libs is not needed.
+- With newer JDK versions the visualization does not work any more, because of incompatibilites of the libraries. This is an open issue.
 
 #### Limitations
 - fix window size 800x600 points
