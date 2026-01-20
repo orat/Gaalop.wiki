@@ -10,7 +10,7 @@ The common subexpression elimination is disabled by default. It can be enabled i
 
 ## Implementation
 
-Implementation is done by plain Java but optionally the algebra system Maxima can be used to find more common subexpressions.
+Implementation is done by plain Java but optionally the symbolic algebra system Maxima can be used to find more common subexpressions.
 
 # One Expression Removal
 
