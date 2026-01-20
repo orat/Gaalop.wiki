@@ -1,4 +1,4 @@
-# Common Subexpression Elimination
+# Common Subexpression Elimination (CSE)
 
 It turns out, that compiled geometric algebra algorithms often contains common subexpressions. If a term occurs more than once, a storage of the computed term into a variable can save recomputation, and this can lead to a faster execution time. On the other side using CSE increases the memory footprint.
 
