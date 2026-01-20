@@ -13,6 +13,7 @@ Note: The wiki is in development process.
 - Start the UI in the Netbeans-IDE by "Run" in the conext menu of the "Gaalop GUI" subproject node in the "Projects" tab
 - [Buitin Functions](wiki/Builtin-Functions)
 - [Pragmas](wiki/Pragmas)
+- [Optimization](wiki/Optimization)
 - [CSE](wiki/CSE)
 
 ## GAALOP architecture
