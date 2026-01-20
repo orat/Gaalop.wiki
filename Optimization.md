@@ -1,3 +1,7 @@
+Optimization in Gaalop can be done with or without the usage of the symbolic algebra system Maxima.
+
+With Maxima the so called "ratsimp()" function (Rational Simplify) is used. This simplifies algebraic expressions, especially rational functions (fractions with polynomials), by combining terms over a common denominator and canceling common factors, transforming them into a single, compact fraction of two polynomials. It automatically applies algebraic rules, puts expressions in a standard form (like \(a/b\)), and can simplify complex fractions, often used after operations like addition or multiplication of rational parts to get a neat, combined result.
+
 # Common Subexpression Elimination (CSE)
 
 It turns out, that compiled geometric algebra algorithms often contains common subexpressions. If a term occurs more than once, a storage of the computed term into a variable can save recomputation, and this can lead to a faster execution time. On the other side using CSE increases the memory footprint.
