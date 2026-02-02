@@ -33,10 +33,9 @@ Using the store result nodes for marking to evaluate immediately. This procedure
 
 It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optInserting".
 
-# Eliminate unused assignments
-
-It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optUnusedAssignments".
-
 ## Implementation 
 
 The reason that this procedure is not possible in all cases is, that for a large script e.g. with only one StoreResultNode at the end of the script all non-marked assignments were inserted in the assignment with the StoreResultNode.getValue() as destination variable. The expression can be very long. Possible too long for the java code limit per method (65535 bytes). Splitting isn´t trival except of splitting the methods between two assignments, so the using of store result nodes can be expensive to compile time.
+# Eliminate unused assignments
+
+It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optUnusedAssignments".
