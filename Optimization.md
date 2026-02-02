@@ -1,6 +1,9 @@
 Optimization in Gaalop can be done with or without the usage of the symbolic algebra system Maxima.
 
-With Maxima the so called "ratsimp()" function (Rational Simplify) is used. This simplifies algebraic expressions, especially rational functions (fractions with polynomials), by combining terms over a common denominator and canceling common factors, transforming them into a single, compact fraction of two polynomials. It automatically applies algebraic rules, puts expressions in a standard form (like \(a/b\)), and can simplify complex fractions, often used after operations like addition or multiplication of rational parts to get a neat, combined result.
+# Implementation
+With Maxima the so called "ratsimp()" function (rational simplify) is used. This simplifies algebraic expressions, especially rational functions (fractions with polynomials), by combining terms over a common denominator and canceling common factors, transforming them into a single, compact fraction of two polynomials. It automatically applies algebraic rules, puts expressions in a standard form (like \(a/b\)), and can simplify complex fractions, often used after operations like addition or multiplication of rational parts to get a neat, combined result.
+
+All optimizations with/without Maxima are done globally over the complete abstract expression tree. That´s why a lot of memory is needed to do the optimization which is currently the main memory limitation.
 
 # Common Subexpression Elimination (CSE)
 
