@@ -11,7 +11,7 @@ It turns out, that compiled geometric algebra algorithms often contains common s
 
 Since GAALOP v.2.2.6, common subexpression elimination is integrated in GAALOP. 
 The common subexpression elimination is disabled by default. It can be enabled in three ways:
-- in the GUI on the configuration tab by the option "optGCSE"
+- in the GUI on the configuration tab "Table-Based Approach" by the option "optGCSE"
 - By using the command line option "--opt-gcse"
 - Via CMake option "optGCSE" when using the GAALOP Precompiler
 
@@ -21,11 +21,21 @@ Implementation is done by plain Java but optionally the symbolic algebra system 
 
 # One Expression Removal
 
+It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optOneExpressionRemoval".
+
 # Constant Propagation
+
+It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optConstantPropagation".
 
 # Inserting
 
 Using the store result nodes for marking to evaluate immediately. This procedure can be very expensive to compile time. 
+
+It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optInserting".
+
+# Eliminate unused assignments
+
+It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optUnusedAssignments".
 
 ## Implementation 
 
