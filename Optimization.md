@@ -25,6 +25,8 @@ It can be enabled in the GUI on the configuration tab "Table-Based Approach" by 
 
 # Constant Propagation
 
+Constant propagation searches variables, whose values are known at compile time, e.g. they are the destination of an constant assignment. The reading usage of this variable can be replaced by the constant value. Further application of the constant folding optimization may bring further performance improvement.
+
 It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optConstantPropagation".
 
 # Inserting
@@ -36,6 +38,13 @@ It can be enabled in the GUI on the configuration tab "Table-Based Approach" by 
 ## Implementation 
 
 The reason that this procedure is not possible in all cases is, that for a large script e.g. with only one StoreResultNode at the end of the script all non-marked assignments were inserted in the assignment with the StoreResultNode.getValue() as destination variable. The expression can be very long. Possible too long for the java code limit per method (65535 bytes). Splitting isn´t trival except of splitting the methods between two assignments, so the using of store result nodes can be expensive to compile time.
+
 # Eliminate unused assignments
+
+This is also known as Dead code elimination. Since the compiler knows at compile time, which blades of which variables are outputted, the compiler is able to decide, which blades are used for which output blade.
+If a destination variable is not used to calculate an outputted blade, it is not needed to perform the assignment and so it can be removed.
+
+## Implementation
+A popular way of implementation of the dead code elimination is the mark&sweep method. At first, all assignments of outputted blades (in literature, they are called critical operations) are marked including all operands to calculate the value of an assignment. After this mark pass, all non-marked operations are removed.
 
 It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optUnusedAssignments".
