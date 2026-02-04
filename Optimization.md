@@ -21,6 +21,10 @@ Implementation is done by plain Java but optionally the symbolic algebra system 
 
 # One Expression Removal
 
+If the destination variable of an assignment is used exactly once, this usage can be replaced by the value of the assignment, and the assignment can be removed.
+
+This optimization reduces only the code size. It does not increase the performance. 
+
 It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optOneExpressionRemoval".
 
 # Constant Propagation
