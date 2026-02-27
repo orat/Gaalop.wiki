@@ -1,5 +1,10 @@
 Optimization in Gaalop can be done with or without the usage of the symbolic algebra system Maxima.
 
+# Syntax
+The character "!" as a prefix of the variable which is assinged to an expression activates an optimization which deletes all multivector components which are not used in the following expressions. 
+
+Typically the last line starts with an "?" to mark that all components of the corresponding multivector are the output.
+
 # Implementation
 With Maxima the so called "ratsimp()" function (rational simplify) is used. This simplifies algebraic expressions, especially rational functions (fractions with polynomials), by combining terms over a common denominator and canceling common factors, transforming them into a single, compact fraction of two polynomials. It automatically applies algebraic rules, puts expressions in a standard form (like \(a/b\)), and can simplify complex fractions, often used after operations like addition or multiplication of rational parts to get a neat, combined result.
 
