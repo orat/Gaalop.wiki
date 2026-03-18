@@ -1,7 +1,7 @@
 Optimization in Gaalop can be done with or without the usage of the symbolic algebra system Maxima.
 
 # Syntax
-The character "!" as a prefix of the variable which is assinged to an expression activates an optimization which deletes all multivector components which are not used in the following expressions. 
+The character "!" as a prefix of the variable which is assinged to an expression activates an optimization which deletes all multivector components which are not used in the following expressions. A sometimes unwished consequence of using this prefix is that in combination with using the flag "optInserting" the assignment is not inserted/unrolled into the exressions marked with the prefix "?" any more. Instead only the assiged variable is used.
 
 Typically the last line starts with an "?" to mark that all components of the corresponding multivector are the output.
 
@@ -41,6 +41,8 @@ It can be enabled in the GUI on the configuration tab "Table-Based Approach" by 
 # Inserting
 
 Using the store result nodes for marking to evaluate immediately. This procedure can be very expensive to compile time. 
+
+Be carefule: Previously defined assignments which are marked with the prefix "!" are not inserted.
 
 It can be enabled in the GUI on the configuration tab "Table-Based Approach" by the option "optInserting".
 
