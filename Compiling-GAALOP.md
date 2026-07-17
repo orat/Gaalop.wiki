@@ -16,14 +16,16 @@ Follow these steps to generate the key and apply it to your build tool:
 1.	Request the Key: Go to the [NVD API Key Request](https://www.google.com/url?sa=i&source=web&rct=j&url=https://nvd.nist.gov/developers/request-an-api-key&ved=2ahUKEwjs392DlNmVAxVMcfEDHeXeFvAQy_kOegoIAggACAAIDhAC&opi=89978449&cd&psig=AOvVaw2FqWljqR_kQgbuMhWc5g50&ust=1784358630248000) page, enter your email, and copy the provided API key.
 2.	Apply to Maven: Add the `<nvdApiKey>` tag to your `<configuration>` block in your pom.xml: 
 
-`<plugin>
+```
+<plugin>
     <groupId>org.owasp</groupId>
     <artifactId>dependency-check-maven</artifactId>
     <version>latest</version>
     <configuration>
         <nvdApiKey>YOUR_API_KEY_HERE</nvdApiKey>
     </configuration>
-</plugin>`
+</plugin>
+```
 
 # Starting GAALOP
 After changing to *distribution/target/distribution-x.y.z-bin/* directory, GAALOP can be started using the files `start.bat` (Windows) or `start.sh` (Linux). Alternatively, you can use the shell command `java -jar starter-1.0.0.jar` and the graphical user interface (GUI) opens. You're now ready to use GAALOP.
