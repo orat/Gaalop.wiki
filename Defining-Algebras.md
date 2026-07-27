@@ -1,6 +1,14 @@
 Starting Gaalop for the first time, the conformal geometric algebra (5d) is used by default. However, Gaalop is able to
 handle arbitrary algebras. It is able to read in built-in and external algebra definition files. 
 
+## Built-in algebras
+
+### Algebras for quanten computing simulation
+
+Algebra definitions for quantum computing simulations depend on the number of qubits. That´s why the UI allows to specify the dimension of these algebras.
+
+The newest algebra is called "Quantum Computing Algebra" and should be used. Only for compatiblity the older versions "quantum register algebra" and quantum bit algebra" are still there as build-in algebras.
+
 ## Defining your own algeba
 
 If you want to integrate an additional algebra, create a directory with the algebra name. Create in this directory 2 files:
