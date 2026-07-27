@@ -34,6 +34,8 @@ ep=0.5*einf-e0,em=0.5*einf+e0
 e1=1,e2=1,e3=1,ep=1,em=-1
 e0=0.5*em-0.5*ep,einf=em+ep
 ```
+### Limitations
+The base vectors must squares to integer numbers smaller than 128, because these values are saved in bytes, see line 4 in the above code example.
 
 ### Macros
 The macro-file has the name "macros.clu" and has to include all the macros of your geometric algebra, at least it must contain following macros:
