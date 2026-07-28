@@ -7,7 +7,7 @@ handle arbitrary algebras. It is able to read in built-in and external algebra d
 
 Algebra definitions for quantum computing simulations depend on the number of qubits. That´s why the UI allows to specify the dimension of these algebras.
 
-The newest algebra is called "Quantum Computing Algebra" and should be used. Only for compatiblity the older versions "quantum register algebra" and quantum bit algebra" are still there as build-in algebras.
+The newest algebra is called "Quantum Computing Algebra" and should be used. Only for compatiblity the older versions "quantum register algebra" - [QRA](https://arxiv.org/pdf/2208.02608) and quantum bit algebra" are still there as build-in algebras.
 
 ## Defining your own algeba
 
