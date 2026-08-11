@@ -11,7 +11,7 @@ The newest algebra is called "Quantum Computing Algebra" - [QCA](https://arxiv.o
 
 #### QCA
 
-##### Created algebra for one qubit
+##### Example - Created algebra for one qubit
 
 ```
 1, e0p, e0m, f1, f1T
