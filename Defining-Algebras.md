@@ -9,9 +9,9 @@ Algebra definitions for quantum computing simulations depend on the number of qu
 
 The newest algebra is called "Quantum Computing Algebra" - [QCA](https://arxiv.org/abs/2606.17621) and should be used. Only for compatiblity the older version "quantum register algebra" - [QRA](https://arxiv.org/pdf/2208.02608) is still there as build-in algebra. The even older algera "quantum bit algebra" - [QBA](https://doi.org/10.1007/978-3-030-70740-8_1) - the first step to work with quantum computing in Gaalop is not supported any more.
 
-## QCA
+#### QCA
 
-# Created algebra for one qubit
+##### Created algebra for one qubit
 
 ```
 1, e0p, e0m, f1, f1T
