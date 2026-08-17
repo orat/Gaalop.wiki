@@ -14,10 +14,10 @@ The newest algebra is called "Quantum Computing Algebra" - [QCA](https://arxiv.o
 ##### Example - Created algebra for one qubit
 
 ```
-1, e0p, e0m, f1, f1T
+1, ei1, ei2, f1, f1T
 e1p=1.0*f1+1.0*f1T,e1m=1.0*f1-1.0*f1T
-1, e0p, e0m, e1p, e1m
-e0p=1, e0m=-1, e1p=1, e1m=-1
+1, ei1, ei2, e1p, e1m
+ei1=1, ei2=1, e1p=1, e1m=-1
 f1=0.5*e1p+0.5*e1m, f1T=0.5*e1p-0.5*e1m
 ```
 
